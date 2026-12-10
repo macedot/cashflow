@@ -21,7 +21,7 @@
     "@playwright/test": "^1.58.2",
     "@vitest/coverage-v8": "^4.1.1",
     "eslint": "^10.1.0",
-    "eslint-plugin-boundaries": "^6.0.2",
+    "eslint-plugin-boundaries": "^7.4.5",
     "jscpd": "^4.0.8",
     "knip": "^6.0.4",
     "prettier": "^3.8.1",
